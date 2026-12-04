@@ -6,13 +6,13 @@ export default class PreloadScene extends Phaser.Scene {
     preload() {
         this.createLoadingBar();
 
-        this.load.image("menu-bg", "/img/gorillaz_game/logo.png");
-        this.load.audio("menu-music", ["/js/gorillaz/audio/song.ogg",]);
+        this.load.image("menu-bg", "/img/logo.png");
+        this.load.audio("menu-music", ["/audio/song.ogg",]);
 
-        this.load.image("player-0", "/img/gorillaz_game/pieces/blue.png");
-        this.load.image("player-1", "/img/gorillaz_game/pieces/red.png");
-        this.load.image("player-2", "/img/gorillaz_game/pieces/green.png");
-        this.load.image("player-3", "/img/gorillaz_game/pieces/yellow.png");
+        this.load.image("player-0", "/img/pieces/blue.png");
+        this.load.image("player-1", "/img/pieces/red.png");
+        this.load.image("player-2", "/img/pieces/green.png");
+        this.load.image("player-3", "/img/pieces/yellow.png");
 
         this.createBoardGame();
     }
@@ -22,7 +22,7 @@ export default class PreloadScene extends Phaser.Scene {
     }
 
     createBoardGame() {
-        const boardPath = "/img/gorillaz_game/board/";
+        const boardPath = "/img/board/";
 
         for (let r = 1; r <= 20; r++) {
             for (let c = 1; c <= 20; c++) {
